@@ -1,0 +1,24 @@
+{
+  "name": "thinking-tools",
+  "owner": {
+    "name": "Pete Kloehn"
+  },
+  "description": "Single-plugin marketplace publishing thinking-tools: a problem-framing toolkit that routes a problem's shape to a fitting decision/design-thinking framework.",
+  "plugins": [
+    {
+      "name": "thinking-tools",
+      "source": "./",
+      "description": "Route a problem's shape to a fitting framework (5 Whys, Root Cause, OODA, Eisenhower, SCAMPER, Six Hats, Cost-Benefit, Inversion, First Principles, 5W1H, Mind Mapping, Empathy Map, Analogical Thinking), offer a short menu, and apply it to frame vague input into usable data points.",
+      "category": "productivity",
+      "tags": [
+        "problem-framing",
+        "decision-making",
+        "thinking-frameworks",
+        "root-cause",
+        "ooda",
+        "first-principles",
+        "agent-skills"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "thinking-tools",
+  "description": "Problem-framing toolkit for agents. When the user brings a problem to think through rather than a task to build, match the problem's shape to a fitting framework (5 Whys, OODA, Eisenhower, SCAMPER, First Principles, ...), offer a short menu, and apply it to turn vague input into usable data points.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Pete Kloehn"
+  },
+  "homepage": "https://github.com/pkloehn1/thinking-tools",
+  "repository": "https://github.com/pkloehn1/thinking-tools",
+  "license": "MIT",
+  "keywords": [
+    "problem-framing",
+    "decision-making",
+    "thinking-frameworks",
+    "root-cause",
+    "ooda",
+    "first-principles",
+    "agent-skills"
+  ]
+}
